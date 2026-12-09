@@ -1,6 +1,14 @@
 import type { Linter } from 'eslint';
 
 const rules: Linter.RulesRecord = {
+  // packages may ship a barrel file next to deep entry points
+  'import-x/avoid-barrel-files': 'off',
+  // importing from the package root is a common way to use a library
+  'import-x/avoid-importing-barrel-files': 'off',
+  // namespaces are useful
+  'import-x/avoid-namespace-import': 'off',
+  // re-exporting all from a module is a common way to build entry points
+  'import-x/avoid-re-export-all': 'off',
   // this rule either forces to write many `type` or duplicate imports
   'import-x/consistent-type-specifier-style': 'off',
   'import-x/default': 'error',
@@ -66,6 +74,7 @@ const rules: Linter.RulesRecord = {
   // no restricted paths by default
   'import-x/no-restricted-paths': 'off',
   'import-x/no-self-import': 'error',
+  'import-x/no-self-package-import': 'error',
   'import-x/no-unassigned-import': 'error',
   'import-x/no-unresolved': ['error', { commonjs: true, caseSensitive: true }],
   // disabled by default: usually it does IDE for you; enable if necessary
