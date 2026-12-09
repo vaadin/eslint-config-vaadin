@@ -86,6 +86,9 @@ const rules: Linter.RulesRecord = {
   // Disallows calling an any type value
   // https://typescript-eslint.io/rules/no-unsafe-call
   '@typescript-eslint/no-unsafe-call': 'error',
+  // Disallow assigning non-instance values to class instance typed locations.
+  // https://typescript-eslint.io/rules/no-unsafe-class-instance-assignment
+  '@typescript-eslint/no-unsafe-class-instance-assignment': 'error',
   // Disallow assigning non-enum values to enum typed locations.
   // https://typescript-eslint.io/rules/no-unsafe-enum-assignment
   '@typescript-eslint/no-unsafe-enum-assignment': 'error',
